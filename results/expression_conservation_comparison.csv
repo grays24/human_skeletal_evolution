@@ -1,0 +1,6 @@
+Gene,HG_log2FC,HC_log2FC,HG_identity (%),HG_coverage (%),HG_substitutions,HG_one_gap_positions,HG_both_gap_positions,HC_identity (%),HC_coverage (%),HC_substitutions,HC_one_gap_positions,HC_both_gap_positions
+CYFIP2,2.432844,2.302799,97.94,94.27,40,118,0,98.66,94.32,26,116,1
+IFI16,-5.462313,-2.756907,98.4,95.96,32,8,76,98.28,92.31,33,160,0
+RPL23,-3.326075,-0.075284,98.25,88.45,33,232,14,98.73,88.4,24,234,13
+RPL35,6.708181,0.495117,98.38,94.63,32,54,58,97.88,92.57,41,140,15
+SRP14,-2.887118,-0.179238,98.58,95.45,28,52,42,98.98,94.63,20,86,25

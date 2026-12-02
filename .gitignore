@@ -1,0 +1,29 @@
+# Large sequencing data
+data/SRA/
+
+# Reference genomes
+reference_genomes/
+
+# Large raw datasets
+files/GSE316891_RAW.tar
+files/MPRA/
+
+# Temporary R files
+.Rhistory
+.RData
+**/.Rhistory
+**/.RData
+
+# Mac system files
+.DS_Store
+
+# Jupyter backups
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.RDataTmp*
+
+# All raw and intermediate sequencing data
+data/
+
+# Unrelated dataset metadata
+files/GSE316891_metadata.txt

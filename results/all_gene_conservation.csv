@@ -1,0 +1,25 @@
+Gene,Comparison,Identity (%),Alignment coverage (%),Comparable positions,Substitutions,One-gap positions,Both-gap positions,Ambiguous positions,Alignment length
+CYFIP2,chimpanzee vs gorilla,98.34,96.79,1993,33,14,52,0,2059
+CYFIP2,human vs chimpanzee,98.66,94.32,1942,26,116,1,0,2059
+CYFIP2,human vs gorilla,97.94,94.27,1941,40,118,0,0,2059
+IFI16,chimpanzee vs gorilla,98.44,92.5,1924,30,152,4,0,2080
+IFI16,human vs chimpanzee,98.28,92.31,1920,33,160,0,0,2080
+IFI16,human vs gorilla,98.4,95.96,1996,32,8,76,0,2080
+NACA,chimpanzee vs gorilla,97.83,67.77,1661,36,678,112,0,2451
+NACA,human vs chimpanzee,48.84,75.93,1861,952,278,312,0,2451
+NACA,human vs gorilla,49.62,64.55,1582,797,836,33,0,2451
+PPP1R14B,chimpanzee vs gorilla,98.33,58.86,1501,25,998,51,0,2550
+PPP1R14B,human vs chimpanzee,99.04,57.02,1454,14,1092,4,0,2550
+PPP1R14B,human vs gorilla,98.1,76.27,1945,37,110,495,0,2550
+RPL23,chimpanzee vs gorilla,98.34,93.24,1986,33,28,116,0,2130
+RPL23,human vs chimpanzee,98.73,88.4,1883,24,234,13,0,2130
+RPL23,human vs gorilla,98.25,88.45,1884,33,232,14,0,2130
+RPL35,chimpanzee vs gorilla,98.14,92.76,1934,36,132,19,0,2085
+RPL35,human vs chimpanzee,97.88,92.57,1930,41,140,15,0,2085
+RPL35,human vs gorilla,98.38,94.63,1973,32,54,58,0,2085
+SRP14,chimpanzee vs gorilla,98.19,93.47,1933,35,134,1,0,2068
+SRP14,human vs chimpanzee,98.98,94.63,1957,20,86,25,0,2068
+SRP14,human vs gorilla,98.58,95.45,1974,28,52,42,0,2068
+SRPX2,chimpanzee vs gorilla,97.97,30.24,938,19,2124,40,0,3102
+SRPX2,human vs chimpanzee,99.09,35.59,1104,10,1792,206,0,3102
+SRPX2,human vs gorilla,98.38,57.83,1794,29,412,896,0,3102
